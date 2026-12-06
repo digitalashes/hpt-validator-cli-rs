@@ -2,8 +2,6 @@
 //! each version the CLI accepts; then the paths around it: gzip, standard input, Extended
 //! and the exit codes.
 
-#![expect(clippy::unwrap_used, reason = "a broken case should fail the test")]
-
 use serde_json::Value;
 use std::fs;
 use std::io::Write;
